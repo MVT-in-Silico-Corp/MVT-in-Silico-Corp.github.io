@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 160 160" role="img" aria-labelledby="t">
+  <title id="t">Careers</title>
+  <circle cx="100" cy="100" r="76" fill="none" stroke="#0000FF" stroke-width="1.2"/>
+  <g fill="none" stroke="#0000FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="60" y="80" width="80" height="54" rx="7"/>
+    <path d="M88 80 V73 A5 5 0 0 1 93 68 H107 A5 5 0 0 1 112 73 V80"/>
+    <path d="M60 101 H140"/>
+  </g>
+</svg>
